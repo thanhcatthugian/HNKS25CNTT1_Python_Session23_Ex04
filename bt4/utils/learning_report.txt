@@ -1,0 +1,5 @@
+--- XUẤT BÁO CÁO HỌC TẬP ---
+Tổng số sinh viên: 3
+Số sinh viên đạt yêu cầu: 2
+Số sinh viên cần cải thiện: 1
+Thời gian báo cáo: 2026-06-15 18:27:12.704924
